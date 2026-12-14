@@ -1,0 +1,11 @@
+{
+  "criteria": {
+    "placed": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {"type": "minecraft:match_block", "blocks": "#snowlog:snowloggable"}
+      }
+    }
+  },
+  "rewards": {"function": "snowlog:placed"}
+}

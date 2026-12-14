@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "Snowlogging: snow on stairs & slabs, fences in snow",
+    "min_format": 121,
+    "max_format": 200
+  }
+}
